@@ -11,7 +11,21 @@ const marcellus = Marcellus({
   weight: ["400"],
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://amanotechnologies.co.ke";
+
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": ["Organization", "ProfessionalService"],
+  name: "AMANO Technologies",
+  url: siteUrl,
+  email: "hello@amanotechnologies.co.ke",
+  telephone: "+254735916581",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Nairobi",
+    addressCountry: "KE",
+  },
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -28,13 +42,19 @@ export const metadata: Metadata = {
       "Websites, business software, AI and automation for businesses, schools and institutions in Kenya.",
     type: "website",
     locale: "en_KE",
+    url: siteUrl,
   },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={marcellus.variable}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+        />
         <Header />
         <main>{children}</main>
         <Footer />

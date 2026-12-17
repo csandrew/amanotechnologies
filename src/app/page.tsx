@@ -4,7 +4,7 @@ import { Button, Container } from "@/components/ui";
 import { motion } from "framer-motion";
 
 const services = [
-  ["Web development", "Mobile-friendly business websites and online stores."],
+  ["Web & mobile app development", "Mobile-friendly business websites and online stores, plus mobile app experiences."],
   ["M-Pesa and payments", "Payments built into your website or business system."],
   ["Custom software", "Portals, web applications, dashboards and APIs."],
   ["Business systems", "Inventory, point-of-sale, booking and school systems."],
@@ -22,11 +22,11 @@ const steps = [
 ] as const;
 
 const solutions = [
-  "Startup",
-  "Business",
-  "Retail",
-  "Education",
-  "Enterprise",
+  ["Startup", "Get a credible first online presence and start capturing customer enquiries.", "Website, online presence and early business tools"],
+  ["Business", "Replace scattered spreadsheets and manual follow-ups with clearer day-to-day operations.", "Web applications and connected business systems"],
+  ["Retail", "Turn visits and orders into a simpler buying journey with local payment options.", "Online store, M-Pesa and inventory workflows"],
+  ["Education", "Give schools and families easier access to information and administration.", "School websites, admissions and records systems"],
+  ["Enterprise", "Connect teams, data and workflows across larger organisations.", "Custom platforms, integrations and reporting"],
 ] as const;
 
 export default function Home() {
@@ -43,7 +43,7 @@ export default function Home() {
                 className="text-5xl font-extrabold leading-[1.05] tracking-[-.06em] sm:text-7xl lg:text-8xl"
               >
                 We design, build, and ship
-                <span className="text-gold"> digital products</span> that work in the real world
+                <span className="hero-accent"> digital products</span> that work in the real world
               </motion.h1>
               <p>
                 We turn ideas into practical digital solutions, creating websites,
@@ -61,7 +61,7 @@ export default function Home() {
                 className="hero-skills"
               >
                 {[
-                  "Web Development",
+                  "Web & Mobile App Development",
                   "Business Systems",
                   "AI & Automation",
                   "M-Pesa Payments",
@@ -119,10 +119,11 @@ export default function Home() {
             </Button>
           </div>
           <div className="home-solutions-grid">
-            {solutions.map((solution) => (
-              <article key={solution}>
-                <h3>{solution}</h3>
-                <p>Practical technology shaped around your requirements.</p>
+            {solutions.map(([name, problem, outcome]) => (
+              <article key={name}>
+                <h3>{name}</h3>
+                <p>{problem}</p>
+                <small>{outcome}</small>
               </article>
             ))}
           </div>
@@ -138,7 +139,7 @@ export default function Home() {
                 Tell us what you need. We will recommend a practical next step.
               </p>
             </div>
-            <Button href="/contacts-form" variant="secondary">
+            <Button href="/contact" variant="secondary">
               Send an enquiry
             </Button>
           </div>

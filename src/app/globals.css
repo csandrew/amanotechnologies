@@ -1035,6 +1035,157 @@ main {
   max-width: 500px;
 }
 
+.portfolio-project-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+
+.portfolio-project-card {
+  justify-content: flex-start;
+  min-height: 0;
+}
+
+.portfolio-project-image {
+  position: relative;
+  width: calc(100% + 56px);
+  aspect-ratio: 16 / 10;
+  margin: -28px -28px 24px;
+  overflow: hidden;
+  border-radius: 15px 15px 0 0;
+  background: var(--page);
+}
+
+.portfolio-project-image img {
+  object-fit: cover;
+}
+
+.portfolio-project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.portfolio-detail-button {
+  border: 1px solid rgba(28, 36, 56, 0.18);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--navy);
+  padding: 10px 16px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.portfolio-detail-button:hover,
+.portfolio-detail-button:focus-visible {
+  border-color: var(--gold);
+  color: var(--brown);
+}
+
+.portfolio-project-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  width: 100%;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(28, 36, 56, 0.12);
+  overflow: hidden;
+}
+
+.portfolio-project-details > div:last-child {
+  grid-column: 1 / -1;
+}
+
+.portfolio-project-details strong {
+  color: var(--brown);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.portfolio-project-details p {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.portfolio-project-details .detail-list {
+  margin-top: 10px;
+}
+
+.portfolio-testimonials {
+  margin-top: 96px;
+}
+
+.testimonial-carousel {
+  max-width: 820px;
+  margin: 40px auto 0;
+  padding: 44px;
+  border: 1px solid rgba(28, 36, 56, 0.12);
+  border-radius: 24px;
+  background: var(--white);
+  box-shadow: 0 18px 60px rgba(28, 36, 56, 0.08);
+  text-align: center;
+}
+
+.testimonial-carousel blockquote {
+  margin: 0;
+}
+
+.testimonial-stars {
+  color: var(--gold);
+  letter-spacing: 0.16em;
+}
+
+.testimonial-carousel blockquote > p {
+  margin: 24px 0 32px;
+  color: var(--navy);
+  font-size: 21px;
+  line-height: 1.65;
+}
+
+.testimonial-carousel footer {
+  display: grid;
+  gap: 4px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(28, 36, 56, 0.1);
+}
+
+.testimonial-carousel footer span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.testimonial-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 28px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.testimonial-controls button {
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(28, 36, 56, 0.16);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--navy);
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.testimonial-controls button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
 .tech-panel {
   padding: 48px;
   border: 1px solid rgba(241, 180, 90, 0.28);
@@ -1464,6 +1615,19 @@ main {
   .pricing-grid,
   .division-grid {
     grid-template-columns: 1fr;
+  }
+
+  .home-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .home-service {
+    padding: 20px 16px;
+  }
+
+  .home-service h3 {
+    font-size: 18px;
   }
 
   .home-solutions-head,

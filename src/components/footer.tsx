@@ -3,10 +3,10 @@ import { navigation, siteConfig } from "@/lib/site";
 import { Container } from "@/components/ui";
 
 const services = [
-  "Web development",
-  "Business systems",
-  "AI and automation",
-  "Support and security",
+  ["Web & mobile app development", "/services#web-development"],
+  ["Business systems", "/services#business-management-systems"],
+  ["AI and automation", "/services#ai-and-automation"],
+  ["Support and security", "/services#support-and-security"],
 ] as const;
 
 export function Footer() {
@@ -21,7 +21,7 @@ export function Footer() {
             <p>{siteConfig.description}</p>
             <p className="footer-tagline">{siteConfig.tagline}</p>
             <Link href="/contact" className="footer-cta">
-              Get a quote
+              Book a free consultation
             </Link>
           </div>
 
@@ -39,8 +39,8 @@ export function Footer() {
           <div className="footer-column">
             <h2>Services</h2>
             <nav aria-label="Footer services">
-              {services.map((service) => (
-                <Link key={service} href="/services">
+              {services.map(([service, href]) => (
+                <Link key={service} href={href}>
                   {service}
                 </Link>
               ))}
@@ -54,16 +54,14 @@ export function Footer() {
                 Phone:{" "}
                 <a href={`tel:${siteConfig.phone}`}>+254 735 916 581</a>
               </span>
-              <span>
-                WhatsApp:{" "}
-                <a href={`https://wa.me/${siteConfig.whatsapp}`}>+254 735 916 581</a>
-              </span>
+             
               <span>
                 Email:{" "}
-                <a href="mailto:hello@amano.co.ke">hello@amano.co.ke</a>
+                <a href="mailto:hello@amanotechnologies.co.ke">hello@amanotechnologies.co.ke</a>
               </span>
               <span>Location: Nairobi, Kenya</span>
-              <span>Business hours: 9:00 AM - 5:00 PM, Monday - Friday</span>
+              <span>Business hours: 8:00 AM - 5:00 PM EAT, Monday - Friday</span>
+              <span>WhatsApp messages outside business hours are answered as soon as possible.</span>
             </address>
           </div>
         </div>

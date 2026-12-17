@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://amanotechnologies.co.ke";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
@@ -8,6 +8,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/services",
     "/solutions",
+    "/portfolio",
+    "/projects",
     "/divisions",
     "/divisions/digital",
     "/divisions/creative",

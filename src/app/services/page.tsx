@@ -8,16 +8,50 @@ export const metadata: Metadata = {
   description: "Websites, business systems and automation designed around how your organisation works.",
 };
 
+
 const services = [
-  ["Web development", "Fast, mobile-friendly business websites and online stores, ready for search engines.", "Explore web development"],
-  ["M-Pesa and payment integration", "Accept payments on your website or business system, with M-Pesa built into the customer journey.", "Explore payments"],
-  ["Custom software development", "Portals, web applications, dashboards and APIs built for your processes.", "Explore custom software"],
-  ["Business management systems", "Inventory, point-of-sale, customer, booking and school systems that keep records in order.", "Explore business systems"],
-  ["AI and automation", "AI assistants, automated notifications and reports that cut repetitive work.", "Explore automation"],
-  ["Hosting and business email", "Domains, hosting, professional email and backups to keep you online.", "Explore hosting"],
-  ["SEO and online visibility", "Search optimisation and Google Business Profile setup that help customers find you.", "Explore SEO"],
-  ["Support and security", "Updates, security monitoring, audits and technical support after launch.", "Explore support"],
+  [
+    "Web & Mobile App Development",
+    "Fast, mobile-friendly business websites and online stores, ready for search engines.",
+    "Explore web & mobile app development"
+  ],
+  [
+    "M-Pesa and Payment Integration",
+    "Accept payments on your website or business system, with M-Pesa built into the customer journey.",
+    "Explore payments"
+  ],
+  [
+    "Custom Software Development",
+    "Portals, web applications, dashboards and APIs built for your processes.",
+    "Explore custom software"
+  ],
+  [
+    "Business Management Systems",
+    "Inventory, point-of-sale, customer, booking and school systems that keep records in order.",
+    "Explore business systems"
+  ],
+  [
+    "AI and Automation",
+    "AI assistants, automated notifications and reports that cut repetitive work.",
+    "Explore automation"
+  ],
+  [
+    "Hosting and Business Email",
+    "Domains, hosting, professional email and backups to keep you online.",
+    "Explore hosting"
+  ],
+  [
+    "SEO and Online Visibility",
+    "Search optimisation and Google Business Profile setup that help customers find you.",
+    "Explore SEO"
+  ],
+  [
+    "Support and Security",
+    "Updates, security monitoring, audits and technical support after launch.",
+    "Explore support"
+  ],
 ] as const;
+
 
 export default function ServicesPage() {
   return (
@@ -32,7 +66,7 @@ export default function ServicesPage() {
           <Reveal><SectionHeading eyebrow="What we provide" title="A Practical Service for Every Stage." /></Reveal>
           <div className="service-grid">
             {services.map(([title, text, cta], index) => (
-              <Reveal key={title} delay={index * 0.06}>
+              <Reveal key={title} delay={index * 0.06} id={title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "")}>
                 <Card className="service-card">
                   <span className="number">0{index + 1}</span>
                   <h3>{title}</h3>

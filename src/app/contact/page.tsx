@@ -25,10 +25,10 @@ export default function ContactPage() {
                 <SectionHeading eyebrow="Project details" title="A Clear First Conversation." description="Share your organisation, the service you need and the result you want." />
                 <div className="contact-details">
                   <div className="contact-detail"><strong>Phone</strong><span>0735916581</span></div>
-                  <div className="contact-detail"><strong>WhatsApp</strong><span>0735916581</span></div>
-                  <div className="contact-detail"><strong>Email</strong><span>hello@amano.co.ke</span></div>
+                  
+                  <div className="contact-detail"><strong>Email</strong><span>hello@amanotechnologies.co.ke</span></div>
                   <div className="contact-detail"><strong>Location</strong><span>Nairobi, Kenya</span></div>
-                  <div className="contact-detail"><strong>Business hours</strong><span>9:00 AM - 5:00 PM, Monday - Friday</span></div>
+                  <div className="contact-detail"><strong>Business hours</strong><span>8:00 AM - 5:00 PM EAT, Monday - Friday</span></div>
                 </div>
               </div>
             </Reveal>

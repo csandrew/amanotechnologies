@@ -69,7 +69,7 @@ export function ContactForm() {
           Service required *
           <select name="service" required defaultValue="">
             <option value="" disabled>Select a service</option>
-            <option>Web development</option>
+            <option>Web & mobile app development</option>
             <option>M-Pesa and payment integration</option>
             <option>Custom software development</option>
             <option>Business management systems</option>

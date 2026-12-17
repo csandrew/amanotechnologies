@@ -36,7 +36,7 @@ export default function AboutPage() {
             </Reveal>
             <Reveal delay={0.1}>
               <div className="visual-box">
-                <div className="visual-label"><span>AMANO Technologies</span><span>Practical · Integrated · Reliable</span></div>
+                <div className="visual-label"><span>AMANO Technologies</span><span>Create · Connect · Innovate</span></div>
               </div>
             </Reveal>
           </div>

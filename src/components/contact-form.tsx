@@ -98,7 +98,7 @@ export function ContactForm() {
         <textarea name="message" rows={6} required placeholder="Tell us about your goals, current challenge and ideal outcome." />
       </label>
       <button type="submit" className="button-primary">Send enquiry</button>
-      <p className="form-note">A form service must be configured before enquiries can be transmitted.</p>
+    
       {status.message && (
         <p role="status" className={`form-status form-status-${status.kind}`}>{status.message}</p>
       )}

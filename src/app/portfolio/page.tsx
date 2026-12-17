@@ -6,7 +6,7 @@ import { Container, SectionHeading } from "@/components/ui";
 
 export const metadata: Metadata = {
   title: "Portfolio",
-  description: "Selected AMANO Technologies projects for retail and education organisations.",
+  description: "Selected AMANO Technologies projects for different businesses and organisations.",
 };
 
 export default function PortfolioPage() {
@@ -15,7 +15,7 @@ export default function PortfolioPage() {
       <PageHero
         eyebrow="Portfolio"
         title="Work for real sectors"
-        description="Two project areas that show how AMANO approaches retail commerce and education."
+        description="Project areas that show how AMANO approaches tasks and creates efficient processes."
       />
       <section className="section">
         <Container>

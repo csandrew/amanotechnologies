@@ -30,16 +30,16 @@ const organizationSchema = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "AMANO Technologies | Websites, Software and Automation in Kenya",
+    default: "AMANO Technologies | Websites, Mobile apps, Software and Automation in Kenya",
     template: "%s | AMANO Technologies",
   },
   description:
-    "Websites, business software, AI and automation for businesses, schools and institutions in Kenya.",
+    "Websites & mobile apps, business software, AI and automation for businesses, schools and institutions in Kenya.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "AMANO Technologies",
     description:
-      "Websites, business software, AI and automation for businesses, schools and institutions in Kenya.",
+      "Websites & mobile apps, business software, AI and automation for businesses, schools and institutions in Kenya.",
     type: "website",
     locale: "en_KE",
     url: siteUrl,

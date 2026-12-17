@@ -46,7 +46,7 @@ export default function Home() {
                 <span className="hero-accent"> digital products</span> that work in the real world
               </motion.h1>
               <p>
-                We turn ideas into practical digital solutions, creating websites,
+                We turn ideas into practical digital solutions, creating websites, mobile applications, 
                 business software and automation that solve real problems and help
                 organisations grow.
               </p>

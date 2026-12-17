@@ -5,7 +5,7 @@ import { Button, Card, Container, SectionHeading } from "@/components/ui";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Websites, business systems and automation designed around how your organisation works.",
+  description: "Websites, mobile applications, business systems and automation designed around how your organisation works.",
 };
 
 
@@ -59,7 +59,7 @@ export default function ServicesPage() {
       <PageHero
         eyebrow="Services"
         title="Software and digital services"
-        description="Websites, business systems and automation, designed around how you work."
+        description="Websites, mobile applications, business systems and automation, designed around how you work."
       />
       <section className="section">
         <Container>

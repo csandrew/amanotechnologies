@@ -29,22 +29,22 @@ const projects = [
 const testimonials = [
   {
     text: "Placeholder referral text. Replace this with an approved client testimonial.",
-    name: "Client Name 1",
+    name: "Reem Ali",
     role: "Position, Organisation",
   },
   {
     text: "Placeholder referral text. Replace this with an approved client testimonial.",
-    name: "Client Name 2",
+    name: "Bill Kibet",
     role: "Position, Organisation",
   },
   {
     text: "Placeholder referral text. Replace this with an approved client testimonial.",
-    name: "Client Name 3",
+    name: "Najma Magashi",
     role: "Position, Organisation",
   },
   {
     text: "Placeholder referral text. Replace this with an approved client testimonial.",
-    name: "Client Name 4",
+    name: "Zuleikha Ramadhan",
     role: "Position, Organisation",
   },
 ] as const;

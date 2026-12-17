@@ -12,7 +12,7 @@ const solutions = [
   {
     name: "Startup",
     target: "New businesses and professionals",
-    price: "From KES 25,000",
+    price: "From KES 35,000",
     includes: ["Website up to 5 pages", "Contact form", "WhatsApp link", "Business email setup help"],
   },
   {

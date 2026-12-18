@@ -97,6 +97,10 @@ export function ContactForm() {
         Project description *
         <textarea name="message" rows={6} required placeholder="Tell us about your goals, current challenge and ideal outcome." />
       </label>
+      <label className="consent-label">
+        <input name="consent" type="checkbox" required />
+        <span>I consent to AMANO Technologies using my details to respond to this enquiry. *</span>
+      </label>
       <button type="submit" className="button-primary">Send enquiry</button>
     
       {status.message && (

@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "AMANO Technologies",
-  tagline: "Create · Connect · Innovate",
+  tagline: "Practical · Reliable · Scalable",
   description:
     "Websites, mobile applications, business software and automation for businesses, schools and institutions in Kenya.",
   phone: "+254735916581",

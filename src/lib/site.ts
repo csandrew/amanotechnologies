@@ -4,7 +4,7 @@ export const siteConfig = {
   description:
     "Websites, mobile applications, business software and automation for businesses, schools and institutions in Kenya.",
   phone: "+254735916581",
-  
+  whatsapp: "254735916581",
 };
 
 export const divisions = [
